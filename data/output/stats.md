@@ -1,12 +1,12 @@
 # Multi-Country IP Aggregation Statistics
 
-**Last Updated:** 2026-12-09 11:46:50 UTC
+**Last Updated:** 2026-12-10 03:28:13 UTC
 
 ## 📈 Country Distribution
 
 ```mermaid
 pie showData title IP Blocklist Distribution by Country
-"United States" : 20.3
+"United States" : 20.2
 "China" : 16.3
 "Brazil" : 4.6
 "India" : 4.5
@@ -17,7 +17,7 @@ pie showData title IP Blocklist Distribution by Country
 "United Kingdom" : 2.2
 "Vietnam" : 2.1
 "France" : 1.9
-"Indonesia" : 1.8
+"Indonesia" : 1.9
 "Canada" : 1.7
 "Pakistan" : 1.6
 "Argentina" : 1.5
@@ -30,66 +30,66 @@ pie showData title IP Blocklist Distribution by Country
 
 ## Overall Summary
 
-- **Total Input IPs:** 2,187,137
+- **Total Input IPs:** 2,180,123
 - **Countries Processed:** 50
-- **Combined Unique IPs:** 1,927,512
+- **Combined Unique IPs:** 1,920,720
 - **Combined Output File:** `aggregated-multi-50countries-combined.txt`
-- **Overall Filter Rate:** 88.13%
+- **Overall Filter Rate:** 88.10%
 
 ## Per-Country Results
 
 | Country | Code | Networks Found | Networks Optimized | IPs Matched | Filter Rate | Output File |
 |---------|------|----------------|--------------------|-----------|-----------|-----------|
-| United States | US | 133,641 | 131,846 | 444,674 | 20.33% | `aggregated-us-only.txt` |
-| China | CN | 7,960 | 7,959 | 355,423 | 16.25% | `aggregated-cn-only.txt` |
-| India | IN | 13,972 | 13,961 | 97,967 | 4.48% | `aggregated-in-only.txt` |
-| Germany | DE | 30,922 | 30,846 | 71,736 | 3.28% | `aggregated-de-only.txt` |
-| Russia | RU | 13,474 | 13,248 | 56,592 | 2.59% | `aggregated-ru-only.txt` |
-| United Kingdom | GB | 36,302 | 36,227 | 48,998 | 2.24% | `aggregated-gb-only.txt` |
-| Thailand | TH | 2,129 | 2,129 | 19,147 | 0.88% | `aggregated-th-only.txt` |
-| Vietnam | VN | 2,302 | 2,302 | 46,772 | 2.14% | `aggregated-vn-only.txt` |
-| South Korea | KR | 4,138 | 4,128 | 25,035 | 1.14% | `aggregated-kr-only.txt` |
-| Brazil | BR | 11,510 | 11,453 | 99,851 | 4.57% | `aggregated-br-only.txt` |
-| Taiwan | TW | 2,565 | 2,565 | 22,863 | 1.05% | `aggregated-tw-only.txt` |
-| Canada | CA | 17,989 | 17,896 | 38,199 | 1.75% | `aggregated-ca-only.txt` |
-| Singapore | SG | 9,942 | 9,935 | 61,261 | 2.80% | `aggregated-sg-only.txt` |
-| Italy | IT | 10,045 | 10,017 | 24,092 | 1.10% | `aggregated-it-only.txt` |
-| Netherlands | NL | 19,482 | 19,428 | 63,413 | 2.90% | `aggregated-nl-only.txt` |
-| Indonesia | ID | 6,892 | 6,891 | 40,420 | 1.85% | `aggregated-id-only.txt` |
-| France | FR | 33,556 | 33,537 | 40,848 | 1.87% | `aggregated-fr-only.txt` |
-| Venezuela | VE | 1,028 | 1,028 | 11,104 | 0.51% | `aggregated-ve-only.txt` |
-| Australia | AU | 11,835 | 11,804 | 21,627 | 0.99% | `aggregated-au-only.txt` |
-| Turkey | TR | 3,664 | 3,646 | 23,341 | 1.07% | `aggregated-tr-only.txt` |
-| Ukraine | UA | 5,461 | 5,419 | 30,378 | 1.39% | `aggregated-ua-only.txt` |
-| Iran | IR | 2,081 | 2,080 | 10,351 | 0.47% | `aggregated-ir-only.txt` |
-| Poland | PL | 8,583 | 8,557 | 17,872 | 0.82% | `aggregated-pl-only.txt` |
-| Mexico | MX | 4,530 | 4,530 | 27,809 | 1.27% | `aggregated-mx-only.txt` |
-| Spain | ES | 11,724 | 11,724 | 17,375 | 0.79% | `aggregated-es-only.txt` |
-| Argentina | AR | 3,707 | 3,707 | 32,926 | 1.51% | `aggregated-ar-only.txt` |
-| Egypt | EG | 821 | 821 | 5,559 | 0.25% | `aggregated-eg-only.txt` |
-| Pakistan | PK | 1,455 | 1,453 | 34,731 | 1.59% | `aggregated-pk-only.txt` |
-| Malaysia | MY | 2,731 | 2,731 | 10,825 | 0.49% | `aggregated-my-only.txt` |
-| Bulgaria | BG | 2,410 | 2,406 | 4,359 | 0.20% | `aggregated-bg-only.txt` |
-| Czechia | CZ | 3,797 | 3,795 | 3,002 | 0.14% | `aggregated-cz-only.txt` |
-| Colombia | CO | 2,383 | 2,383 | 13,208 | 0.60% | `aggregated-co-only.txt` |
-| United Arab Emirates | AE | 4,015 | 4,015 | 7,103 | 0.32% | `aggregated-ae-only.txt` |
-| Romania | RO | 4,222 | 4,216 | 4,519 | 0.21% | `aggregated-ro-only.txt` |
-| Kazakhstan | KZ | 1,354 | 1,353 | 4,924 | 0.23% | `aggregated-kz-only.txt` |
-| Morocco | MA | 400 | 400 | 7,101 | 0.32% | `aggregated-ma-only.txt` |
-| Saudi Arabia | SA | 1,852 | 1,852 | 8,037 | 0.37% | `aggregated-sa-only.txt` |
-| South Africa | ZA | 4,036 | 4,024 | 14,364 | 0.66% | `aggregated-za-only.txt` |
-| Bangladesh | BD | 2,890 | 2,885 | 20,155 | 0.92% | `aggregated-bd-only.txt` |
-| Chile | CL | 2,027 | 2,025 | 11,507 | 0.53% | `aggregated-cl-only.txt` |
-| Nigeria | NG | 1,201 | 1,201 | 2,882 | 0.13% | `aggregated-ng-only.txt` |
-| Kenya | KE | 941 | 941 | 4,897 | 0.22% | `aggregated-ke-only.txt` |
-| Algeria | DZ | 233 | 233 | 2,862 | 0.13% | `aggregated-dz-only.txt` |
-| Serbia | RS | 1,030 | 1,030 | 2,044 | 0.09% | `aggregated-rs-only.txt` |
-| Peru | PE | 1,179 | 1,178 | 3,836 | 0.18% | `aggregated-pe-only.txt` |
-| Sri Lanka | LK | 287 | 287 | 1,158 | 0.05% | `aggregated-lk-only.txt` |
-| Iraq | IQ | 710 | 710 | 5,737 | 0.26% | `aggregated-iq-only.txt` |
-| Ethiopia | ET | 123 | 123 | 1,897 | 0.09% | `aggregated-et-only.txt` |
-| Ghana | GH | 373 | 373 | 863 | 0.04% | `aggregated-gh-only.txt` |
-| Belarus | BY | 412 | 412 | 1,868 | 0.09% | `aggregated-by-only.txt` |
+| United States | US | 133,641 | 131,846 | 440,849 | 20.22% | `aggregated-us-only.txt` |
+| China | CN | 7,960 | 7,959 | 354,580 | 16.26% | `aggregated-cn-only.txt` |
+| India | IN | 13,972 | 13,961 | 97,250 | 4.46% | `aggregated-in-only.txt` |
+| Germany | DE | 30,922 | 30,846 | 71,495 | 3.28% | `aggregated-de-only.txt` |
+| Russia | RU | 13,474 | 13,248 | 56,349 | 2.58% | `aggregated-ru-only.txt` |
+| United Kingdom | GB | 36,302 | 36,227 | 48,990 | 2.25% | `aggregated-gb-only.txt` |
+| Thailand | TH | 2,129 | 2,129 | 19,146 | 0.88% | `aggregated-th-only.txt` |
+| Vietnam | VN | 2,302 | 2,302 | 46,772 | 2.15% | `aggregated-vn-only.txt` |
+| South Korea | KR | 4,138 | 4,128 | 25,045 | 1.15% | `aggregated-kr-only.txt` |
+| Brazil | BR | 11,510 | 11,453 | 99,812 | 4.58% | `aggregated-br-only.txt` |
+| Taiwan | TW | 2,565 | 2,565 | 22,827 | 1.05% | `aggregated-tw-only.txt` |
+| Canada | CA | 17,989 | 17,896 | 38,109 | 1.75% | `aggregated-ca-only.txt` |
+| Singapore | SG | 9,942 | 9,935 | 61,118 | 2.80% | `aggregated-sg-only.txt` |
+| Italy | IT | 10,045 | 10,017 | 24,052 | 1.10% | `aggregated-it-only.txt` |
+| Netherlands | NL | 19,482 | 19,428 | 63,247 | 2.90% | `aggregated-nl-only.txt` |
+| Indonesia | ID | 6,892 | 6,891 | 40,384 | 1.85% | `aggregated-id-only.txt` |
+| France | FR | 33,556 | 33,537 | 40,757 | 1.87% | `aggregated-fr-only.txt` |
+| Venezuela | VE | 1,028 | 1,028 | 11,110 | 0.51% | `aggregated-ve-only.txt` |
+| Australia | AU | 11,835 | 11,804 | 21,619 | 0.99% | `aggregated-au-only.txt` |
+| Turkey | TR | 3,664 | 3,646 | 23,334 | 1.07% | `aggregated-tr-only.txt` |
+| Ukraine | UA | 5,461 | 5,419 | 30,379 | 1.39% | `aggregated-ua-only.txt` |
+| Iran | IR | 2,081 | 2,080 | 10,358 | 0.48% | `aggregated-ir-only.txt` |
+| Poland | PL | 8,583 | 8,557 | 17,821 | 0.82% | `aggregated-pl-only.txt` |
+| Mexico | MX | 4,530 | 4,530 | 27,764 | 1.27% | `aggregated-mx-only.txt` |
+| Spain | ES | 11,724 | 11,724 | 17,335 | 0.80% | `aggregated-es-only.txt` |
+| Argentina | AR | 3,707 | 3,707 | 32,985 | 1.51% | `aggregated-ar-only.txt` |
+| Egypt | EG | 821 | 821 | 5,552 | 0.25% | `aggregated-eg-only.txt` |
+| Pakistan | PK | 1,455 | 1,453 | 34,681 | 1.59% | `aggregated-pk-only.txt` |
+| Malaysia | MY | 2,731 | 2,731 | 10,828 | 0.50% | `aggregated-my-only.txt` |
+| Bulgaria | BG | 2,410 | 2,406 | 4,367 | 0.20% | `aggregated-bg-only.txt` |
+| Czechia | CZ | 3,797 | 3,795 | 3,003 | 0.14% | `aggregated-cz-only.txt` |
+| Colombia | CO | 2,383 | 2,383 | 13,206 | 0.61% | `aggregated-co-only.txt` |
+| United Arab Emirates | AE | 4,015 | 4,015 | 7,056 | 0.32% | `aggregated-ae-only.txt` |
+| Romania | RO | 4,222 | 4,216 | 4,498 | 0.21% | `aggregated-ro-only.txt` |
+| Kazakhstan | KZ | 1,354 | 1,353 | 4,921 | 0.23% | `aggregated-kz-only.txt` |
+| Morocco | MA | 400 | 400 | 7,091 | 0.33% | `aggregated-ma-only.txt` |
+| Saudi Arabia | SA | 1,852 | 1,852 | 8,020 | 0.37% | `aggregated-sa-only.txt` |
+| South Africa | ZA | 4,036 | 4,024 | 14,328 | 0.66% | `aggregated-za-only.txt` |
+| Bangladesh | BD | 2,890 | 2,885 | 20,141 | 0.92% | `aggregated-bd-only.txt` |
+| Chile | CL | 2,027 | 2,025 | 11,516 | 0.53% | `aggregated-cl-only.txt` |
+| Nigeria | NG | 1,201 | 1,201 | 2,889 | 0.13% | `aggregated-ng-only.txt` |
+| Kenya | KE | 941 | 941 | 4,893 | 0.22% | `aggregated-ke-only.txt` |
+| Algeria | DZ | 233 | 233 | 2,851 | 0.13% | `aggregated-dz-only.txt` |
+| Serbia | RS | 1,030 | 1,030 | 2,041 | 0.09% | `aggregated-rs-only.txt` |
+| Peru | PE | 1,179 | 1,178 | 3,832 | 0.18% | `aggregated-pe-only.txt` |
+| Sri Lanka | LK | 287 | 287 | 1,139 | 0.05% | `aggregated-lk-only.txt` |
+| Iraq | IQ | 710 | 710 | 5,747 | 0.26% | `aggregated-iq-only.txt` |
+| Ethiopia | ET | 123 | 123 | 1,898 | 0.09% | `aggregated-et-only.txt` |
+| Ghana | GH | 373 | 373 | 865 | 0.04% | `aggregated-gh-only.txt` |
+| Belarus | BY | 412 | 412 | 1,870 | 0.09% | `aggregated-by-only.txt` |
 
 ## IP Sources
 
