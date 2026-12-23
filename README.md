@@ -2,7 +2,7 @@
 
 ![Workflow Status](https://github.com/dewdmadbro/ip-blocklist-dewd/actions/workflows/ip-aggregation.yml/badge.svg)
 ![Countries](https://img.shields.io/badge/Countries-50-278EF5)
-![Total IPs Blocked](https://img.shields.io/badge/Blocked_IPs-2065852-2D56A8)
+![Total IPs Blocked](https://img.shields.io/badge/Blocked_IPs-2065495-2D56A8)
           
 ![Issues](https://img.shields.io/github/issues/dewdmadbro/ip-blocklist-dewd)
 ![Last Commit](https://img.shields.io/github/last-commit/dewdmadbro/ip-blocklist-dewd)
@@ -27,14 +27,14 @@ Automated IP blocklist aggregation with multi-country geographical filtering
 
 ## 📊 Latest Statistics
 
-**Last Updated:** 2026-12-23 14:09:37 UTC
+**Last Updated:** 2026-12-23 23:22:44 UTC
 
 ## 📈 Country Distribution
 
 ```mermaid
 pie showData title IP Blocklist Distribution by Country
 "United States" : 20.5
-"China" : 17.5
+"China" : 17.6
 "India" : 4.5
 "Brazil" : 4.3
 "Germany" : 3.4
@@ -57,66 +57,66 @@ pie showData title IP Blocklist Distribution by Country
 
 ## Overall Summary
 
-- **Total Input IPs:** 2,065,852
+- **Total Input IPs:** 2,065,495
 - **Countries Processed:** 50
-- **Combined Unique IPs:** 1,824,206
+- **Combined Unique IPs:** 1,823,937
 - **Combined Output File:** `aggregated-multi-50countries-combined.txt`
-- **Overall Filter Rate:** 88.30%
+- **Overall Filter Rate:** 88.31%
 
 ## Per-Country Results
 
 | Country | Code | Networks Found | Networks Optimized | IPs Matched | Filter Rate | Output File |
 |---------|------|----------------|--------------------|-----------|-----------|-----------|
-| United States | US | 135,097 | 133,312 | 424,117 | 20.53% | `aggregated-us-only.txt` |
-| China | CN | 7,932 | 7,931 | 362,256 | 17.54% | `aggregated-cn-only.txt` |
-| India | IN | 14,073 | 14,062 | 93,245 | 4.51% | `aggregated-in-only.txt` |
-| Germany | DE | 31,061 | 30,951 | 69,825 | 3.38% | `aggregated-de-only.txt` |
-| Russia | RU | 13,485 | 13,260 | 51,780 | 2.51% | `aggregated-ru-only.txt` |
-| United Kingdom | GB | 36,564 | 36,482 | 47,473 | 2.30% | `aggregated-gb-only.txt` |
-| Thailand | TH | 2,142 | 2,142 | 18,266 | 0.88% | `aggregated-th-only.txt` |
-| Vietnam | VN | 2,345 | 2,345 | 44,631 | 2.16% | `aggregated-vn-only.txt` |
-| South Korea | KR | 4,218 | 4,181 | 25,083 | 1.21% | `aggregated-kr-only.txt` |
-| Brazil | BR | 12,075 | 12,016 | 89,504 | 4.33% | `aggregated-br-only.txt` |
-| Taiwan | TW | 2,580 | 2,580 | 22,317 | 1.08% | `aggregated-tw-only.txt` |
-| Canada | CA | 18,106 | 18,011 | 35,837 | 1.73% | `aggregated-ca-only.txt` |
-| Singapore | SG | 9,921 | 9,914 | 60,767 | 2.94% | `aggregated-sg-only.txt` |
-| Italy | IT | 10,153 | 10,135 | 20,802 | 1.01% | `aggregated-it-only.txt` |
-| Netherlands | NL | 19,718 | 19,662 | 62,843 | 3.04% | `aggregated-nl-only.txt` |
-| Indonesia | ID | 6,965 | 6,964 | 37,194 | 1.80% | `aggregated-id-only.txt` |
-| France | FR | 33,718 | 33,700 | 38,138 | 1.85% | `aggregated-fr-only.txt` |
+| United States | US | 135,097 | 133,312 | 423,493 | 20.50% | `aggregated-us-only.txt` |
+| China | CN | 7,932 | 7,931 | 363,051 | 17.58% | `aggregated-cn-only.txt` |
+| India | IN | 14,073 | 14,062 | 93,188 | 4.51% | `aggregated-in-only.txt` |
+| Germany | DE | 31,061 | 30,951 | 69,766 | 3.38% | `aggregated-de-only.txt` |
+| Russia | RU | 13,485 | 13,260 | 51,806 | 2.51% | `aggregated-ru-only.txt` |
+| United Kingdom | GB | 36,564 | 36,482 | 47,355 | 2.29% | `aggregated-gb-only.txt` |
+| Thailand | TH | 2,142 | 2,142 | 18,263 | 0.88% | `aggregated-th-only.txt` |
+| Vietnam | VN | 2,345 | 2,345 | 44,626 | 2.16% | `aggregated-vn-only.txt` |
+| South Korea | KR | 4,218 | 4,181 | 25,099 | 1.22% | `aggregated-kr-only.txt` |
+| Brazil | BR | 12,075 | 12,016 | 89,064 | 4.31% | `aggregated-br-only.txt` |
+| Taiwan | TW | 2,580 | 2,580 | 22,328 | 1.08% | `aggregated-tw-only.txt` |
+| Canada | CA | 18,106 | 18,011 | 35,842 | 1.74% | `aggregated-ca-only.txt` |
+| Singapore | SG | 9,921 | 9,914 | 60,899 | 2.95% | `aggregated-sg-only.txt` |
+| Italy | IT | 10,153 | 10,135 | 20,807 | 1.01% | `aggregated-it-only.txt` |
+| Netherlands | NL | 19,718 | 19,662 | 62,880 | 3.04% | `aggregated-nl-only.txt` |
+| Indonesia | ID | 6,965 | 6,964 | 37,186 | 1.80% | `aggregated-id-only.txt` |
+| France | FR | 33,718 | 33,700 | 38,131 | 1.85% | `aggregated-fr-only.txt` |
 | Venezuela | VE | 1,036 | 1,036 | 10,009 | 0.48% | `aggregated-ve-only.txt` |
-| Australia | AU | 11,836 | 11,805 | 21,183 | 1.03% | `aggregated-au-only.txt` |
-| Turkey | TR | 3,720 | 3,701 | 21,186 | 1.03% | `aggregated-tr-only.txt` |
-| Ukraine | UA | 5,409 | 5,368 | 27,036 | 1.31% | `aggregated-ua-only.txt` |
-| Iran | IR | 2,034 | 2,033 | 9,760 | 0.47% | `aggregated-ir-only.txt` |
-| Poland | PL | 8,709 | 8,683 | 15,298 | 0.74% | `aggregated-pl-only.txt` |
-| Mexico | MX | 4,523 | 4,523 | 23,615 | 1.14% | `aggregated-mx-only.txt` |
-| Spain | ES | 11,726 | 11,726 | 15,205 | 0.74% | `aggregated-es-only.txt` |
-| Argentina | AR | 3,717 | 3,717 | 28,800 | 1.39% | `aggregated-ar-only.txt` |
-| Egypt | EG | 803 | 803 | 4,981 | 0.24% | `aggregated-eg-only.txt` |
-| Pakistan | PK | 1,466 | 1,464 | 30,554 | 1.48% | `aggregated-pk-only.txt` |
-| Malaysia | MY | 2,789 | 2,789 | 9,451 | 0.46% | `aggregated-my-only.txt` |
-| Bulgaria | BG | 2,413 | 2,409 | 4,439 | 0.21% | `aggregated-bg-only.txt` |
-| Czechia | CZ | 3,798 | 3,796 | 2,578 | 0.12% | `aggregated-cz-only.txt` |
-| Colombia | CO | 2,424 | 2,424 | 10,544 | 0.51% | `aggregated-co-only.txt` |
-| United Arab Emirates | AE | 3,959 | 3,959 | 6,344 | 0.31% | `aggregated-ae-only.txt` |
-| Romania | RO | 4,203 | 4,196 | 4,292 | 0.21% | `aggregated-ro-only.txt` |
+| Australia | AU | 11,836 | 11,805 | 21,184 | 1.03% | `aggregated-au-only.txt` |
+| Turkey | TR | 3,720 | 3,701 | 21,172 | 1.03% | `aggregated-tr-only.txt` |
+| Ukraine | UA | 5,409 | 5,368 | 27,043 | 1.31% | `aggregated-ua-only.txt` |
+| Iran | IR | 2,034 | 2,033 | 9,784 | 0.47% | `aggregated-ir-only.txt` |
+| Poland | PL | 8,709 | 8,683 | 15,282 | 0.74% | `aggregated-pl-only.txt` |
+| Mexico | MX | 4,523 | 4,523 | 23,575 | 1.14% | `aggregated-mx-only.txt` |
+| Spain | ES | 11,726 | 11,726 | 15,186 | 0.74% | `aggregated-es-only.txt` |
+| Argentina | AR | 3,717 | 3,717 | 28,782 | 1.39% | `aggregated-ar-only.txt` |
+| Egypt | EG | 803 | 803 | 4,992 | 0.24% | `aggregated-eg-only.txt` |
+| Pakistan | PK | 1,466 | 1,464 | 30,649 | 1.48% | `aggregated-pk-only.txt` |
+| Malaysia | MY | 2,789 | 2,789 | 9,463 | 0.46% | `aggregated-my-only.txt` |
+| Bulgaria | BG | 2,413 | 2,409 | 4,438 | 0.21% | `aggregated-bg-only.txt` |
+| Czechia | CZ | 3,798 | 3,796 | 2,582 | 0.13% | `aggregated-cz-only.txt` |
+| Colombia | CO | 2,424 | 2,424 | 10,527 | 0.51% | `aggregated-co-only.txt` |
+| United Arab Emirates | AE | 3,959 | 3,959 | 6,332 | 0.31% | `aggregated-ae-only.txt` |
+| Romania | RO | 4,203 | 4,196 | 4,320 | 0.21% | `aggregated-ro-only.txt` |
 | Kazakhstan | KZ | 1,380 | 1,379 | 4,075 | 0.20% | `aggregated-kz-only.txt` |
-| Morocco | MA | 410 | 410 | 6,378 | 0.31% | `aggregated-ma-only.txt` |
-| Saudi Arabia | SA | 1,865 | 1,865 | 6,921 | 0.34% | `aggregated-sa-only.txt` |
-| South Africa | ZA | 4,049 | 4,037 | 12,759 | 0.62% | `aggregated-za-only.txt` |
-| Bangladesh | BD | 3,021 | 3,016 | 12,909 | 0.62% | `aggregated-bd-only.txt` |
+| Morocco | MA | 410 | 410 | 6,373 | 0.31% | `aggregated-ma-only.txt` |
+| Saudi Arabia | SA | 1,865 | 1,865 | 6,912 | 0.33% | `aggregated-sa-only.txt` |
+| South Africa | ZA | 4,049 | 4,037 | 12,743 | 0.62% | `aggregated-za-only.txt` |
+| Bangladesh | BD | 3,021 | 3,016 | 12,914 | 0.63% | `aggregated-bd-only.txt` |
 | Chile | CL | 2,056 | 2,054 | 8,741 | 0.42% | `aggregated-cl-only.txt` |
-| Nigeria | NG | 1,219 | 1,219 | 2,457 | 0.12% | `aggregated-ng-only.txt` |
-| Kenya | KE | 951 | 951 | 4,072 | 0.20% | `aggregated-ke-only.txt` |
-| Algeria | DZ | 237 | 237 | 2,658 | 0.13% | `aggregated-dz-only.txt` |
+| Nigeria | NG | 1,219 | 1,219 | 2,462 | 0.12% | `aggregated-ng-only.txt` |
+| Kenya | KE | 951 | 951 | 4,069 | 0.20% | `aggregated-ke-only.txt` |
+| Algeria | DZ | 237 | 237 | 2,661 | 0.13% | `aggregated-dz-only.txt` |
 | Serbia | RS | 1,049 | 1,049 | 1,741 | 0.08% | `aggregated-rs-only.txt` |
-| Peru | PE | 1,235 | 1,234 | 3,148 | 0.15% | `aggregated-pe-only.txt` |
-| Sri Lanka | LK | 292 | 292 | 1,206 | 0.06% | `aggregated-lk-only.txt` |
-| Iraq | IQ | 727 | 727 | 3,889 | 0.19% | `aggregated-iq-only.txt` |
-| Ethiopia | ET | 124 | 124 | 1,479 | 0.07% | `aggregated-et-only.txt` |
-| Ghana | GH | 376 | 376 | 884 | 0.04% | `aggregated-gh-only.txt` |
-| Belarus | BY | 401 | 401 | 1,536 | 0.07% | `aggregated-by-only.txt` |
+| Peru | PE | 1,235 | 1,234 | 3,147 | 0.15% | `aggregated-pe-only.txt` |
+| Sri Lanka | LK | 292 | 292 | 1,204 | 0.06% | `aggregated-lk-only.txt` |
+| Iraq | IQ | 727 | 727 | 3,892 | 0.19% | `aggregated-iq-only.txt` |
+| Ethiopia | ET | 124 | 124 | 1,481 | 0.07% | `aggregated-et-only.txt` |
+| Ghana | GH | 376 | 376 | 885 | 0.04% | `aggregated-gh-only.txt` |
+| Belarus | BY | 401 | 401 | 1,533 | 0.07% | `aggregated-by-only.txt` |
 
 ## IP Sources
 
@@ -147,58 +147,58 @@ pie showData title IP Blocklist Distribution by Country
 
 ### 📁 Generated Files
 
-- **`aggregated.txt`** - 2,065,852 total aggregated IPs from all sources
-- **`aggregated-ae-only.txt`** - 6,344 IPs from AE
-- **`aggregated-ar-only.txt`** - 28,800 IPs from AR
-- **`aggregated-au-only.txt`** - 21,183 IPs from AU
-- **`aggregated-bd-only.txt`** - 12,909 IPs from BD
-- **`aggregated-bg-only.txt`** - 4,439 IPs from BG
-- **`aggregated-br-only.txt`** - 89,504 IPs from BR
-- **`aggregated-by-only.txt`** - 1,536 IPs from BY
-- **`aggregated-ca-only.txt`** - 35,837 IPs from CA
+- **`aggregated.txt`** - 2,065,495 total aggregated IPs from all sources
+- **`aggregated-ae-only.txt`** - 6,332 IPs from AE
+- **`aggregated-ar-only.txt`** - 28,782 IPs from AR
+- **`aggregated-au-only.txt`** - 21,184 IPs from AU
+- **`aggregated-bd-only.txt`** - 12,914 IPs from BD
+- **`aggregated-bg-only.txt`** - 4,438 IPs from BG
+- **`aggregated-br-only.txt`** - 89,064 IPs from BR
+- **`aggregated-by-only.txt`** - 1,533 IPs from BY
+- **`aggregated-ca-only.txt`** - 35,842 IPs from CA
 - **`aggregated-cl-only.txt`** - 8,741 IPs from CL
-- **`aggregated-cn-only.txt`** - 362,256 IPs from CN
-- **`aggregated-co-only.txt`** - 10,544 IPs from CO
-- **`aggregated-cz-only.txt`** - 2,578 IPs from CZ
-- **`aggregated-de-only.txt`** - 69,825 IPs from DE
-- **`aggregated-dz-only.txt`** - 2,658 IPs from DZ
-- **`aggregated-eg-only.txt`** - 4,981 IPs from EG
-- **`aggregated-es-only.txt`** - 15,205 IPs from ES
-- **`aggregated-et-only.txt`** - 1,479 IPs from ET
-- **`aggregated-fr-only.txt`** - 38,138 IPs from FR
-- **`aggregated-gb-only.txt`** - 47,473 IPs from GB
-- **`aggregated-gh-only.txt`** - 884 IPs from GH
-- **`aggregated-id-only.txt`** - 37,194 IPs from ID
-- **`aggregated-in-only.txt`** - 93,245 IPs from IN
-- **`aggregated-iq-only.txt`** - 3,889 IPs from IQ
-- **`aggregated-ir-only.txt`** - 9,760 IPs from IR
-- **`aggregated-it-only.txt`** - 20,802 IPs from IT
-- **`aggregated-ke-only.txt`** - 4,072 IPs from KE
-- **`aggregated-kr-only.txt`** - 25,083 IPs from KR
+- **`aggregated-cn-only.txt`** - 363,051 IPs from CN
+- **`aggregated-co-only.txt`** - 10,527 IPs from CO
+- **`aggregated-cz-only.txt`** - 2,582 IPs from CZ
+- **`aggregated-de-only.txt`** - 69,766 IPs from DE
+- **`aggregated-dz-only.txt`** - 2,661 IPs from DZ
+- **`aggregated-eg-only.txt`** - 4,992 IPs from EG
+- **`aggregated-es-only.txt`** - 15,186 IPs from ES
+- **`aggregated-et-only.txt`** - 1,481 IPs from ET
+- **`aggregated-fr-only.txt`** - 38,131 IPs from FR
+- **`aggregated-gb-only.txt`** - 47,355 IPs from GB
+- **`aggregated-gh-only.txt`** - 885 IPs from GH
+- **`aggregated-id-only.txt`** - 37,186 IPs from ID
+- **`aggregated-in-only.txt`** - 93,188 IPs from IN
+- **`aggregated-iq-only.txt`** - 3,892 IPs from IQ
+- **`aggregated-ir-only.txt`** - 9,784 IPs from IR
+- **`aggregated-it-only.txt`** - 20,807 IPs from IT
+- **`aggregated-ke-only.txt`** - 4,069 IPs from KE
+- **`aggregated-kr-only.txt`** - 25,099 IPs from KR
 - **`aggregated-kz-only.txt`** - 4,075 IPs from KZ
-- **`aggregated-lk-only.txt`** - 1,206 IPs from LK
-- **`aggregated-ma-only.txt`** - 6,378 IPs from MA
-- **`aggregated-mx-only.txt`** - 23,615 IPs from MX
-- **`aggregated-my-only.txt`** - 9,451 IPs from MY
-- **`aggregated-ng-only.txt`** - 2,457 IPs from NG
-- **`aggregated-nl-only.txt`** - 62,843 IPs from NL
-- **`aggregated-pe-only.txt`** - 3,148 IPs from PE
-- **`aggregated-pk-only.txt`** - 30,554 IPs from PK
-- **`aggregated-pl-only.txt`** - 15,298 IPs from PL
-- **`aggregated-ro-only.txt`** - 4,292 IPs from RO
+- **`aggregated-lk-only.txt`** - 1,204 IPs from LK
+- **`aggregated-ma-only.txt`** - 6,373 IPs from MA
+- **`aggregated-mx-only.txt`** - 23,575 IPs from MX
+- **`aggregated-my-only.txt`** - 9,463 IPs from MY
+- **`aggregated-ng-only.txt`** - 2,462 IPs from NG
+- **`aggregated-nl-only.txt`** - 62,880 IPs from NL
+- **`aggregated-pe-only.txt`** - 3,147 IPs from PE
+- **`aggregated-pk-only.txt`** - 30,649 IPs from PK
+- **`aggregated-pl-only.txt`** - 15,282 IPs from PL
+- **`aggregated-ro-only.txt`** - 4,320 IPs from RO
 - **`aggregated-rs-only.txt`** - 1,741 IPs from RS
-- **`aggregated-ru-only.txt`** - 51,780 IPs from RU
-- **`aggregated-sa-only.txt`** - 6,921 IPs from SA
-- **`aggregated-sg-only.txt`** - 60,767 IPs from SG
-- **`aggregated-th-only.txt`** - 18,266 IPs from TH
-- **`aggregated-tr-only.txt`** - 21,186 IPs from TR
-- **`aggregated-tw-only.txt`** - 22,317 IPs from TW
-- **`aggregated-ua-only.txt`** - 27,036 IPs from UA
-- **`aggregated-us-only.txt`** - 424,117 IPs from US
+- **`aggregated-ru-only.txt`** - 51,806 IPs from RU
+- **`aggregated-sa-only.txt`** - 6,912 IPs from SA
+- **`aggregated-sg-only.txt`** - 60,899 IPs from SG
+- **`aggregated-th-only.txt`** - 18,263 IPs from TH
+- **`aggregated-tr-only.txt`** - 21,172 IPs from TR
+- **`aggregated-tw-only.txt`** - 22,328 IPs from TW
+- **`aggregated-ua-only.txt`** - 27,043 IPs from UA
+- **`aggregated-us-only.txt`** - 423,493 IPs from US
 - **`aggregated-ve-only.txt`** - 10,009 IPs from VE
-- **`aggregated-vn-only.txt`** - 44,631 IPs from VN
-- **`aggregated-za-only.txt`** - 12,759 IPs from ZA
-- **`aggregated-multi-50countries-combined.txt`** - 1,824,206 unique IPs (deduplicated across all countries)
+- **`aggregated-vn-only.txt`** - 44,626 IPs from VN
+- **`aggregated-za-only.txt`** - 12,743 IPs from ZA
+- **`aggregated-multi-50countries-combined.txt`** - 1,823,937 unique IPs (deduplicated across all countries)
 
 ---
 
